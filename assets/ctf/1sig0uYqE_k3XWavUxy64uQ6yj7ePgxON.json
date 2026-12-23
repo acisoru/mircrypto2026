@@ -1,0 +1,21 @@
+{
+  "known_pairs": [
+    {
+      "plaintext": "01645476",
+      "ciphertext": "a0aacfb6"
+    },
+    {
+      "plaintext": "5e9b15ab",
+      "ciphertext": "b2043f0a"
+    },
+    {
+      "plaintext": "bfa2c476",
+      "ciphertext": "5fec6ba5"
+    }
+  ],
+  "encrypted_flag": [
+    "b8d24c34",
+    "9005017e",
+    "e6fb8a48"
+  ]
+}
